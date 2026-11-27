@@ -1,0 +1,42 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "db:generate": "prisma generate",
+    "build": "tsc",
+    "dev": "npm run db:deploy && npm run db:seed && tsx watch src/index.ts",
+    "db:deploy": "node scripts/check-database-url.js && prisma migrate deploy",
+    "db:migrate": "node scripts/check-database-url.js && prisma migrate dev",
+    "db:seed": "node scripts/check-database-url.js && prisma db seed",
+    "test": "npm run build && node --test dist/backend/src/tests/*.test.js",
+    "start": "npm run db:deploy && npm run build && npm run db:seed && node dist/backend/src/index.js"
+  },
+  "prisma": {
+    "seed": "node prisma/seed.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "devDependencies": {
+    "@types/ws": "^8.18.1",
+    "tsx": "^4.23.15",
+    "typescript": "^5.9.2"
+  },
+  "dependencies": {
+    "@google/genai": "^1.13.0",
+    "@prisma/client": "^6.19.3",
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.3",
+    "@y/websocket-server": "^0.1.1",
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.1",
+    "express": "^5.1.0",
+    "livekit-server-sdk": "^2.13.2",
+    "prisma": "^6.19.3",
+    "ws": "^8.18.3",
+    "zod": "^4.6.7"
+  }
+}

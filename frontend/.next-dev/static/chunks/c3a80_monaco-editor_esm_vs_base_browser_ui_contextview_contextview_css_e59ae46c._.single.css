@@ -1,0 +1,14 @@
+/* [project]/frontend/node_modules/monaco-editor/esm/vs/base/browser/ui/contextview/contextview.css [app-client] (css) */
+.context-view {
+  position: absolute;
+}
+
+.context-view.fixed {
+  all: initial;
+  color: inherit;
+  font-family: inherit;
+  font-size: 13px;
+  position: fixed;
+}
+
+/*# sourceMappingURL=c3a80_monaco-editor_esm_vs_base_browser_ui_contextview_contextview_css_e59ae46c._.single.css.map*/

@@ -1,0 +1,32 @@
+{
+    auto_https disable_redirects
+}
+
+:80 {
+    redir https://{host}{uri} permanent
+}
+
+10.103.46.190:443 {
+    tls internal
+
+    @websocket {
+        header Connection *Upgrade*
+        header Upgrade websocket
+    }
+
+    handle @websocket {
+        reverse_proxy backend:8080
+    }
+
+    handle /api/* {
+        reverse_proxy backend:8080
+    }
+
+    handle /livekit/* {
+        reverse_proxy backend:8080
+    }
+
+    handle {
+        reverse_proxy frontend:3000
+    }
+}

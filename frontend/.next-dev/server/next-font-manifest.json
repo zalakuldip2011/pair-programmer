@@ -1,0 +1,19 @@
+{
+  "app": {
+    "[project]/frontend/app/page": [
+      "static/media/b0a57561b6cb5495-s.p.d06edde1.woff2",
+      "static/media/8ee3a1ba4ed5baee-s.p.9593fb78.woff2"
+    ],
+    "[project]/frontend/app/problems/page": [
+      "static/media/b0a57561b6cb5495-s.p.d06edde1.woff2",
+      "static/media/8ee3a1ba4ed5baee-s.p.9593fb78.woff2"
+    ],
+    "[project]/frontend/app/room/[id]/page": [
+      "static/media/b0a57561b6cb5495-s.p.d06edde1.woff2",
+      "static/media/8ee3a1ba4ed5baee-s.p.9593fb78.woff2"
+    ]
+  },
+  "appUsingSizeAdjust": true,
+  "pages": {},
+  "pagesUsingSizeAdjust": false
+}

@@ -1,0 +1,24 @@
+{
+  "pages": {
+    "/page": [
+      "static/chunks/c3a80_next_dist_65a9a468._.js",
+      "static/chunks/frontend_app_favicon_ico_mjs_fbc7f408._.js",
+      "static/chunks/[root-of-the-server]__345b6291._.css",
+      "static/chunks/frontend_6494b4cd._.js",
+      "static/chunks/frontend_app_layout_tsx_510d9862._.js",
+      "static/chunks/c3a80_next_dist_client_components_builtin_global-error_e635c070.js",
+      "static/chunks/frontend_afcb4fc1._.js",
+      "static/chunks/c3a80_d0202072._.js",
+      "static/chunks/frontend_app_page_tsx_e635c070._.js",
+      "static/chunks/[turbopack]_browser_dev_hmr-client_hmr-client_ts_9f7a9ad5._.js",
+      "static/chunks/c3a80_next_dist_compiled_react-dom_a667acc3._.js",
+      "static/chunks/c3a80_next_dist_compiled_next-devtools_index_e421c735.js",
+      "static/chunks/c3a80_next_dist_compiled_0aa48213._.js",
+      "static/chunks/c3a80_next_dist_client_c5bb6899._.js",
+      "static/chunks/c3a80_next_dist_e079ee93._.js",
+      "static/chunks/c3a80_@swc_helpers_cjs_67dad1da._.js",
+      "static/chunks/frontend_e69f0d32._.js",
+      "static/chunks/frontend_ad18697b._.js"
+    ]
+  }
+}
